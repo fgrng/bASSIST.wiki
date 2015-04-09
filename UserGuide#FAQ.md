@@ -60,6 +60,6 @@ Zeilenumbrüche, mehrfache Leerzeichen und HTML Tags entfernt.
 Dies kann zwei Gründe haben. Entweder existieren für diesen Kurs noch keine
 Themengebiete und zugehörige Aufgaben, oder Ihre Daten wurden noch nicht
 validiert. Bevor Sie auf die Materialien eines Kurses zugreifen können,
-müssen die Tutor\*innen oder Dozent\*innen des Kurses deine Daten
+müssen die Tutor\*innen oder Dozent\*innen des Kurses Ihre Daten
 überprüfen. Sobald dies geschehen ist, erhalten Sie automatisch eine
 Benachrichtigung an Ihre registrierte Email Adresse.
