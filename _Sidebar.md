@@ -1,9 +1,11 @@
-* [[Anleitung|UserGuide]]
-  * [[… für Student*innen|UserGuide#Students]]
-  * [[… für Tutor*innen|UserGuide#Tutors]]
-  * [[… für Dozent*innen|UserGuide#Teachers]]
-  * [[… für Assistent*innen|UserGuide#Assistants]]
-  * [[… für Administrator*innen|UserGuide#Administrators]]
+#### [[Anleitung|UserGuide]]
+  * [[Student*innen|UserGuide#Students]]
+  * [[Tutor*innen|UserGuide#Tutors]]
+  * [[Dozent*innen|UserGuide#Teachers]]
+  * [[Assistent*innen|UserGuide#Assistants]]
+  * [[Administrator*innen|UserGuide#Administrators]]
   * [[Häufig gestellte Fragen|UserGuide#FAQ]]
-* [Installation](https://github.com/fgrng/bASSIST)
-* [[Hinweise für Programmierer|HackerGuide]]
+
+#### [Installation](https://github.com/fgrng/bASSIST)
+
+#### [[Hinweise für Programmierer|HackerGuide]]
