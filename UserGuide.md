@@ -8,6 +8,8 @@ anzumelden.
 
 [[img/signin.png]]
 
+## Registrierung und Anmeldung
+
 Wenn Sie bereits einen Nutzer\*innen-Account besitzen, geben Sie Ihre
 Zugangsdaten ein und melden Sie sich an. Wenn Sie einen neuen Account
 erstellen wollen, klicken Sie auf den **Registrieren**-Button.
@@ -42,6 +44,16 @@ Anmelden und gelangen so in die Kursübersicht.
 	
 	Mit freundlichem Gruß
 	das bASSIST-Team
+
+## Navigation
+
+In der Navigationsleiste (oben rechts) können Sie Ihr Nutzerprofil einsehen
+und bearbeiten. Außerdem finden Sie dort die Funktion, sich abzumelden und
+Ihre aktuelle Sitzung zu beenden. Außerdem finden Sie dort (oben links)
+eine Schnellauswahl Ihrer belegten Kurse und den Link zu der Liste aller
+angebotenen Kurse.
+
+## Rollenspezifische Fortsetzung
 
 Die weitere Bedienung von bASSIST unterscheidet sich, je nach dem welche
 Rolle Sie einnehmen.
