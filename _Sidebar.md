@@ -8,4 +8,4 @@
 
 #### [Installation](https://github.com/fgrng/bASSIST)
 
-#### [[Hinweise für Programmierer|HackerGuide]]
+#### [[Hinweise für Programmierer*innen|HackerGuide]]
