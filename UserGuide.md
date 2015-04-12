@@ -1,18 +1,19 @@
 # Anleitung
 
-Um bASSIST zu benutzen zu können, müssen Sie zunächst die Webapplikation in
-einem Webbrowser Ihrer Wahl aufrufen. Unter welcher Adresse diese zu finden
-ist, erfahren Sie vermutlich in Ihren Kursunterlagen. Wenn sie diese
-Adresse aufrufen, werden Sie auf der Startseite dazu aufgerufen, sich
-anzumelden.
+Um bASSIST benutzen zu können, müssen Sie zunächst die Webapplikation in
+einem Webbrowser Ihrer Wahl öffnen. Unter welcher Adresse diese zu finden
+ist, erfahren Sie in Ihren Kursunterlagen oder von Ihrem\*r
+Dozent\*in. Wenn sie diese Adresse aufrufen, werden Sie auf der Startseite
+dazu aufgerufen, sich anzumelden.
 
 [[img/signin.png]]
 
 ## Registrierung und Anmeldung
 
-Wenn Sie bereits einen Nutzer\*innen-Account besitzen, geben Sie Ihre
+Wenn Sie bereits einen Benutzer\*innen-Account besitzen, geben Sie Ihre
 Zugangsdaten ein und melden Sie sich an. Wenn Sie einen neuen Account
-erstellen wollen, klicken Sie auf den **Registrieren**-Button.
+erstellen möchten, klicken Sie auf den **Registrieren**-Button. Von Ihnen
+werden dann in einem Formular folgende Eingaben erwartet.
 
 [[img/signup.png]]
 
@@ -26,12 +27,12 @@ erstellen wollen, klicken Sie auf den **Registrieren**-Button.
   Kontext in dem bASSIST eingesetzt wird, werden auf Basis dieser Daten
   Leistungsnachweise o.Ä. erstellt.
 
-Sobald Sie die Registrierung durchgeführt haben, erhalten Sie von bASSIST
-eine Email an die eingegebene Adresse, die einen speziellen Link auf
-bASSIST enthält. Mit einem Klick auf diesen Link bestätigen Sie, dass Sie
-die eingegebene Email-Adresse abrufen können und schalten So Ihren Account
-frei. Ist Ihr Account freigeschaltet können Sie sich wie oben beschrieben
-Anmelden und gelangen so in die Kursübersicht.
+Sobald die Registrierung durchgeführt ist, erhalten Sie von bASSIST eine
+Email an die eingegebene Adresse, welche einen speziellen Link enthält. Mit
+einem Klick auf diesen Link bestätigen Sie, dass Sie die eingegebene
+Email-Adresse abrufen können und schalten So Ihren Account frei. Ist Ihr
+Account freigeschaltet können Sie sich wie oben beschrieben Anmelden und
+gelangen so in die Kursübersicht.
 
     Hallo Max Mustermann
 		
@@ -53,7 +54,7 @@ Ihre aktuelle Sitzung zu beenden. Außerdem finden Sie dort (oben links)
 eine Schnellauswahl Ihrer belegten Kurse und den Link zu der Liste aller
 angebotenen Kurse.
 
-## Rollenspezifische Fortsetzung
+## Rollenspezifische Anleitungen
 
 Die weitere Bedienung von bASSIST unterscheidet sich, je nach dem welche
 Rolle Sie einnehmen.
