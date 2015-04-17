@@ -59,8 +59,8 @@ angebotenen Kurse.
 Die weitere Bedienung von bASSIST unterscheidet sich, je nach dem welche
 Rolle Sie einnehmen.
 
-- [[Anleitung für Student\*innen|UserGuide#Students]]
-- [[Anleitung für Tutor\*innen|UserGuide#Tutors]]
-- [[Anleitung für Dozent\*innen|UserGuide#Teachers]]
-- [[Anleitung für Assistent\*innen|UserGuide#Assistants]]
-- [[Anleitung für Administrator\*innen|UserGuide#Administrators]]
+- [[Anleitung für Student*innen|UserGuide#Students]]
+- [[Anleitung für Tutor*innen|UserGuide#Tutors]]
+- [[Anleitung für Dozent*innen|UserGuide#Teachers]]
+- [[Anleitung für Assistent*innen|UserGuide#Assistants]]
+- [[Anleitung für Administrator*innen|UserGuide#Administrators]]

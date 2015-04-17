@@ -13,14 +13,14 @@ Zeitpunkt vollen Zugriff zu dem Kurs.
 ## Abgaben einreichen
 
 Die Student\*innen bearbeiten innerhalb von Kursen Aufgaben zu
-verschiedenen Themengebieten. Unter *Themengebiete* erhalten Sie eine
+verschiedenen Themengebieten. Unter **Themengebiete** erhalten Sie eine
 Übersicht über die Themengebiete und die zugehörigen Aufgaben.
 
 [[img/index_subjects_student.png]]
 
 Aufgaben zu denen eine Abgabe erwartet wird, es sich also um eine
 Pflichtaufgabe handelt oder Ihre Gruppe mit der Aufgabengruppe
-übereinstimmt, sind blau gefärbt. Mit einem Klick auf *Neue Abgabe*
+übereinstimmt, sind blau gefärbt. Mit einem Klick auf **Neue Abgabe**
 gelangen Sie zu dem Editor, der Ihnen das Verfassen einer Abgabe
 ermöglicht.
 
@@ -30,11 +30,11 @@ Links befindet sich das Textfeld, wo Sie Ihre Aufgabe bearbeiten und Ihren
 Text eintragen können. Die Erstellung und Bearbeitung der Abgaben ist nur
 bis zum Abgabetermin möglich.
 
-Mit einem Klick auf *Speichern* wird der bisher geschriebene Text
+Mit einem Klick auf **Speichern** wird der bisher geschriebene Text
 zwischengespeichern. Ihre Aufgabe gilt zu diesem Zeitpunkt noch nicht als
-*abgegeben* und ist für die Tutor\*innen nicht sichtbar. Mit einem Klick
-auf *Speichern und Beenden* wird der Text gespeichert und Sie verlassen den
-Editor. Mit einem Klick auf *Speichern und Einreichen* wird ihr Text
+**abgegeben** und ist für die Tutor\*innen nicht sichtbar. Mit einem Klick
+auf **Speichern und Beenden** wird der Text gespeichert und Sie verlassen den
+Editor. Mit einem Klick auf **Speichern und Einreichen** wird ihr Text
 endgültig gespeichert und für Ihre\*n Tutor\*in sichtbar. Es ist ab diesem
 Zeitpunkt keine weitere Bearbeitung möglich. Ist die Bearbeitungszeit der
 Aufgabe abgelaufen, gilt ihr Text automatisch als abgegeben.
@@ -47,8 +47,8 @@ eine Bewertung erfolgt ist, bleibt die Aufgabe gelb eingefärbt.
 [[img/index_subjects_student_passed.png]]
 
 Ist eine Bewertung vorhanden, so färbt sich die Aufgabe, je nach Bewertung
-Ihres Texts grün oder rot. Mit einem Klick auf *Anzeigen* in
-der Spalte *Abgaben* können sie das Feedback zu Ihrem Texteingesehen.
+Ihres Texts grün oder rot. Mit einem Klick auf **Anzeigen** in
+der Spalte **Abgaben** können sie das Feedback zu Ihrem Texteingesehen.
 
 [[img/show_feedback.png]]
 
