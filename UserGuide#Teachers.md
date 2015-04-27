@@ -14,6 +14,12 @@
 
 ## Student*innen verwalten
 
+Mit einem Klick auf **Student\*innen** erhalten Sie eine Übersicht über
+alle Student\*innen des Kurses. Mit einem Klick auf **Validieren** können sie
+die Nutzerdaten bestätigen und den\*die Student\*in für den Kurs
+freischalten. Der\*die Student\*in erhält eine Benachrichtigung per Email,
+dass die Materialien des Kurses nun erreichbar sind.
+
 [[img/index_students_teacher.png]]
 
 ## Tutorien verwalten

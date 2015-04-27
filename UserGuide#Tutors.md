@@ -61,7 +61,7 @@ haben Sie die Möglichkeit mit einem Klick auf **Abgabe nachreichen** eine
 Abgabe für diese\*n Student\*in zu erstellen. Anschließen können Sie diese,
 wie oben beschrieben, mit einem Feedback versehen.
 
-# Student*innen des Tutoriums übersicht
+# Student*innen des Tutoriums
 
 Mit einem Klick auf **Meine Student\*innen** erhalten Sie eine Tabelle mit
 den Student\*innen Ihres Tutoriums. Sie können hier ablesen, welche Abgaben

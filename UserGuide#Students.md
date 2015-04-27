@@ -54,7 +54,7 @@ der Spalte **Abgaben** können sie das Feedback zu Ihrem Texteingesehen.
 
 Auf der linken Seite finden Sie Ihren eingereichten Text. Auf der rechten
 Seite finden Sie das Feedback, was von Ihre\*r Tutor\*in verfasst wurde. In
-der Leiste darüber sehen Sie, je nach Aufgabentyp Ihre erreichte
-Punktzahl. Ist der Balken grün gefärbt, so haben Sie die Aufgabe
-zufriedenstellend gelöst. Ist der Balken rot gefärbt, so gilt die Aufgabe
-als nicht bestanden.
+der Leiste darüber sehen Sie, je nach Aufgabentyp Ihre erreichte Punktzahl
+oder den Status bestanden/nicht-bestanden. Ist der Balken grün gefärbt, so
+haben Sie die Aufgabe zufriedenstellend gelöst. Ist der Balken rot gefärbt,
+so gilt die Aufgabe als nicht bestanden.
