@@ -5,7 +5,7 @@ verantwortlich. Genau wie die Dozent\*innen sind sie berechtigt die
 Student\*innen zu validieren, also für einen Kurs freizuschalten.
 
 Um sich als Tutor\*in für einen Kurs zu registrieren, benötigen Sie einen
-Schlüssel. Diesen erhalten Sie dem\*der Dozent\*in des Kurses oder dem\*der
+Schlüssel. Diesen erhalten Sie von Dozent\*in des Kurses oder dem\*der
 Assistent\*in von βASSIST.
 
 [[img/create_role_tutor.png]]
